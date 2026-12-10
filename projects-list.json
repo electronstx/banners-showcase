@@ -76,6 +76,10 @@
     "project": "november-2026"
   },
   {
+    "client": "gazprom",
+    "project": "november-2026-dzen"
+  },
+  {
     "client": "gifts",
     "project": "october-2026"
   },
